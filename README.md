@@ -1,13 +1,19 @@
 <p align="center">
-  <b>English</b> | <a href="README.tr.md">Türkçe</a> | <a href="README.da.md">Dansk</a>
-</p>
-
-<p align="center">
   <img src="assets/banner.png" alt="Avela Pointers. Twelve sets of mouse pointers for Linux." width="100%">
 </p>
 
+<div align="center">
+
+![All twelve sets: the arrow, the hand and the pointer that waits](docs/images/pointers.gif)
+
+</div>
+
 <p align="center">
   <b>From plain black to a bee that beats its wings. Pick one, and it is yours in a minute.</b>
+</p>
+
+<p align="center">
+  <b>English</b> | <a href="README.tr.md">Türkçe</a> | <a href="README.da.md">Dansk</a>
 </p>
 
 <p align="center">
@@ -25,10 +31,6 @@
   <a href="#sizes"><kbd>&nbsp;Sizes&nbsp;</kbd></a>&nbsp;
   <a href="#colour"><kbd>&nbsp;Your&nbsp;colour&nbsp;</kbd></a>&nbsp;
   <a href="#shell"><kbd>&nbsp;Avela&nbsp;Shell&nbsp;</kbd></a>
-</p>
-
-<p align="center">
-  <img src="docs/images/pointers.webp" alt="All twelve sets: the arrow, the hand and the pointer that waits" width="100%">
 </p>
 
 <a id="look"></a>

@@ -1,13 +1,19 @@
 <p align="center">
-  <a href="README.md">English</a> | <a href="README.tr.md">Türkçe</a> | <b>Dansk</b>
-</p>
-
-<p align="center">
   <img src="assets/banner.png" alt="Avela Pointers. Tolv sæt musemarkører til Linux." width="100%">
 </p>
 
+<div align="center">
+
+![Alle tolv sæt: pilen, hånden og markøren, der venter](docs/images/pointers.gif)
+
+</div>
+
 <p align="center">
   <b>Fra helt enkel sort til en bi, der slår med vingerne. Vælg en, så er den din om et minut.</b>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> | <a href="README.tr.md">Türkçe</a> | <b>Dansk</b>
 </p>
 
 <p align="center">
@@ -25,10 +31,6 @@
   <a href="#sizes"><kbd>&nbsp;Størrelser&nbsp;</kbd></a>&nbsp;
   <a href="#colour"><kbd>&nbsp;Din&nbsp;farve&nbsp;</kbd></a>&nbsp;
   <a href="#shell"><kbd>&nbsp;Avela&nbsp;Shell&nbsp;</kbd></a>
-</p>
-
-<p align="center">
-  <img src="docs/images/pointers.webp" alt="Alle tolv sæt: pilen, hånden og markøren, der venter" width="100%">
 </p>
 
 <a id="look"></a>

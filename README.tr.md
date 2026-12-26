@@ -1,13 +1,19 @@
 <p align="center">
-  <a href="README.md">English</a> | <b>Türkçe</b> | <a href="README.da.md">Dansk</a>
-</p>
-
-<p align="center">
   <img src="assets/banner.png" alt="Avela Pointers. Linux için on iki fare imleci seti." width="100%">
 </p>
 
+<div align="center">
+
+![On iki setin hepsi: ok, el ve bekleme imleci](docs/images/pointers.gif)
+
+</div>
+
 <p align="center">
   <b>Sade siyahtan kanat çırpan arıya kadar. Birini seç, bir dakikada senin olsun.</b>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> | <b>Türkçe</b> | <a href="README.da.md">Dansk</a>
 </p>
 
 <p align="center">
@@ -25,10 +31,6 @@
   <a href="#sizes"><kbd>&nbsp;Boyutlar&nbsp;</kbd></a>&nbsp;
   <a href="#colour"><kbd>&nbsp;Kendi&nbsp;rengin&nbsp;</kbd></a>&nbsp;
   <a href="#shell"><kbd>&nbsp;Avela&nbsp;Shell&nbsp;</kbd></a>
-</p>
-
-<p align="center">
-  <img src="docs/images/pointers.webp" alt="On iki setin hepsi: ok, el ve bekleme imleci" width="100%">
 </p>
 
 <a id="look"></a>
